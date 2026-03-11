@@ -72,6 +72,13 @@ export default function IceMachineBookingWebsite() {
       </section>
 
       <section className="max-w-6xl mx-auto px-6 py-10 text-center">
+        <p className="text-lg font-semibold text-slate-700">Scan to Book Service Instantly</p>
+        <div className="flex justify-center mt-4">
+          <img src="/qr-booking.png" alt="Scan to book ice machine cleaning" className="w-40 h-40 border rounded-lg shadow" />
+        </div>
+        <p className="text-sm text-slate-500 mt-3">Restaurant managers can scan this code to open the booking page.</p>
+
+        
         <p className="text-lg font-semibold text-slate-700">Call or Text to Schedule Service</p>
         <p className="text-3xl font-bold text-blue-800 mt-2">760‑660‑3145</p>
       </section>
@@ -84,6 +91,18 @@ export default function IceMachineBookingWebsite() {
         <p className="text-slate-600 leading-7 max-w-3xl mt-4">
           With years of refrigeration and mechanical experience, we understand how these machines work and how to properly clean and maintain them. Our goal is simple: keep your ice clean, your machine running efficiently, and your business ready for inspections.
         </p>
+      </section>
+
+      <section id="risk" className="max-w-6xl mx-auto px-6 py-14">
+        <h2 className="text-3xl font-bold mb-6">Why Ice Machine Cleaning Matters</h2>
+        <div className="bg-red-50 border border-red-200 rounded-2xl p-6 max-w-3xl">
+          <p className="text-slate-700 leading-7">
+            Health inspectors frequently check ice machines for mold, slime, and mineral buildup. Dirty ice machines can lead to health code violations because the ice served to customers is considered a food product.
+          </p>
+          <p className="text-slate-700 leading-7 mt-4">
+            Regular professional cleaning helps remove hidden contamination inside the evaporator plate, water system, and storage bin. Keeping the machine clean protects your customers, improves ice quality, and helps ensure your business is prepared for inspections.
+          </p>
+        </div>
       </section>
 
       <section id="services" className="max-w-6xl mx-auto px-6 py-14">
