@@ -1,4 +1,4 @@
-export default function App() {
+export default function IceMachineBookingWebsite() {
   const securityFeatures = [
     'Email verification required',
     'Phone confirmation before approval',
@@ -13,6 +13,25 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">
+      <nav className="bg-white border-b border-slate-200 sticky top-0 z-10">
+        <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+          <div className="font-bold text-lg text-blue-800">Ice Machine Cleaning Service</div>
+          <div className="flex gap-6 text-sm font-medium text-slate-700">
+            <a href="#about" className="hover:text-blue-700">About</a>
+            <a href="#services" className="hover:text-blue-700">Services</a>
+            <a href="#booking" className="hover:text-blue-700">Book</a>
+            <a href="tel:7606603145" className="text-blue-800 font-semibold">Call</a>
+          </div>
+        </div>
+      </nav>
+
+      {/* Floating call button for mobile users */}
+      <a
+        href="tel:7606603145"
+        className="fixed bottom-6 right-6 bg-green-600 hover:bg-green-700 text-white font-bold px-5 py-3 rounded-full shadow-lg z-20"
+      >
+        Call 760‑660‑3145
+      </a>
       <section className="bg-gradient-to-r from-cyan-700 to-blue-800 text-white">
         <div className="max-w-6xl mx-auto px-6 py-16">
           <div className="grid md:grid-cols-2 gap-10 items-center">
@@ -50,6 +69,21 @@ export default function App() {
             </div>
           </div>
         </div>
+      </section>
+
+      <section className="max-w-6xl mx-auto px-6 py-10 text-center">
+        <p className="text-lg font-semibold text-slate-700">Call or Text to Schedule Service</p>
+        <p className="text-3xl font-bold text-blue-800 mt-2">760‑660‑3145</p>
+      </section>
+
+      <section id="about" className="max-w-6xl mx-auto px-6 py-14">
+        <h2 className="text-3xl font-bold mb-6">About Us</h2>
+        <p className="text-slate-600 leading-7 max-w-3xl">
+          We specialize in commercial ice machine cleaning and sanitation for restaurants, bars, hotels, and coffee shops. Ice machines often develop hidden mold, slime, and mineral scale that can contaminate ice and reduce machine performance. Our service focuses on deep cleaning, sanitizing, and inspecting the machine so businesses can maintain safe ice production and avoid health inspection issues.
+        </p>
+        <p className="text-slate-600 leading-7 max-w-3xl mt-4">
+          With years of refrigeration and mechanical experience, we understand how these machines work and how to properly clean and maintain them. Our goal is simple: keep your ice clean, your machine running efficiently, and your business ready for inspections.
+        </p>
       </section>
 
       <section id="services" className="max-w-6xl mx-auto px-6 py-14">
@@ -150,6 +184,26 @@ export default function App() {
           </div>
         </div>
       </section>
+
+      <footer className="bg-slate-900 text-white mt-10">
+        <div className="max-w-6xl mx-auto px-6 py-10 grid md:grid-cols-3 gap-6">
+          <div>
+            <h4 className="font-bold mb-2">Ice Machine Cleaning Service</h4>
+            <p className="text-sm text-slate-300">Professional commercial ice machine cleaning and sanitation for restaurants, hotels, and bars.</p>
+          </div>
+          <div>
+            <h4 className="font-bold mb-2">Contact</h4>
+            <p className="text-sm">Phone: 760‑660‑3145</p>
+            <p className="text-sm">Email: service@example.com</p>
+          </div>
+          <div>
+            <h4 className="font-bold mb-2">Service Area</h4>
+            <p className="text-sm text-slate-300">Palm Desert • Indio • La Quinta • Coachella Valley</p>
+          </div>
+        </div>
+        <div className="text-center text-xs text-slate-400 pb-6">© {new Date().getFullYear()} Ice Machine Cleaning Service</div>
+      </footer>
+
     </div>
   );
 }
